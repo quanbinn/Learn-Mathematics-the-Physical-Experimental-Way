@@ -4,7 +4,7 @@
 
 $$
 \begin{array}{r|l}
-       & \quad 1 \\[-2pt]
+       & 1 \\
     1  & \sqrt{2.00\,00\,00\,00}
 \end{array}
 $$
