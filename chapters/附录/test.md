@@ -11,6 +11,15 @@ $$
 \end{array}
 $$
 
+$$
+\begin{array}{r|l}
+       & \kern0.7em 1.4 \\
+    1.4 & \sqrt{2.00000000} \\
+       & \color{red}{1.4 \times 1.4} = 1.96 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
+       & 1.5 \times 1.5 = 2.25 \quad \color{blue}{> 2} \quad \color{red}{\times}
+\end{array}
+$$
+
 第一步：求平方根的第一位小数
 
 $$
