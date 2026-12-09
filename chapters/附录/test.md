@@ -5,6 +5,13 @@
 $$
 \begin{array}{r|l}
        & \quad 1 \\[-2pt]
+    1  & \sqrt{2.00\,00\,00\,00}
+\end{array}
+$$
+
+$$
+\begin{array}{r|l}
+       & \quad 1 \\[-2pt]
     1  & \sqrt{2.00\,00\,00\,00} \\
        & \color{red}{1 \times 1} = 1 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
        & 2 \times 2 = 4 \quad \color{blue}{> 2} \quad \color{red}{\times}
@@ -316,7 +323,7 @@ $$
 - 假设y的数值为4，那么 $2824 \times 4 = 11296 < 11900$，判断出这个数值可能为4；
 - 假设y的数值为5，那么 $2825 \times 5 = 14125 > 11900$，判断出这个数值不可能为5或者比5大。
 
-$$ 
+$$
 \begin{align*}
 x &= 1.41, \quad b = 1000, \quad a = 2 \\
 \Rightarrow (1.41 + \frac{y}{1000})^2 &\le 2 \\
@@ -329,10 +336,10 @@ x &= 1.41, \quad b = 1000, \quad a = 2 \\
 \end{align*}
 $$
 
-$$ 
+$$
 (2820 + y) \times y \le 11900 
 $$
-$$ 
+$$
 \left. \begin{array}{l} 2820 \times 0 = 0 \\ 2821 \times 1 = 2821 \\ 2822 \times 2 = 5644 \\ 2823 \times 3 = 8469 \\ 2824 \times 4 = 11296 \\ 2825 \times 5 = 14125 \end{array} \right\} \le 11900 
 $$
 
