@@ -45,7 +45,7 @@ $$
 & 1.411 \times 1.411 = 1.990921 \quad \color{blue}{<2} \\
 & 1.412 \times 1.412 = 1.993744 \quad \color{blue}{<2} \\
 & 1.413 \times 1.413 = 1.996569 \quad \color{blue}{<2} \\
-& \color{red}{1.4\underline{1}\underline{4} \times 1.41\underline{4}} = 1.999396 \quad \color{blue}{<2} \quad \color{red}{\checkmark} \\
+& \color{red}{1.41\underline{4} \times 1.41\underline{4}} = 1.999396 \quad \color{blue}{<2} \quad \color{red}{\checkmark} \\
 & 1.415 \times 1.415 = 2.002225 \quad \color{blue}{>2} \quad \color{red}{\times}
 \end{array}
 $$
