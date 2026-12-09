@@ -18,6 +18,15 @@ $$
 
 $$
 \begin{array}{r|l}
+       & \kern0.7em 1 \\
+    1  & \sqrt{2.00000000}
+       & \color{red}{1 \times 1} = 1 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
+       & 2 \times 2 = 4 \quad \color{blue}{> 2} \quad \color{red}{\times}
+\end{array}
+$$
+
+$$
+\begin{array}{r|l}
        & \quad 1 \\[-2pt]
     1  & \sqrt{2.00000000} \\
        & \color{red}{1 \times 1} = 1 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
