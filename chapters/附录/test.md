@@ -11,7 +11,7 @@ $$
 
 $$
 \begin{array}{r|l}
-       & \kern0.5em 1 \\
+       & \kern0.7em 1 \\
     1  & \sqrt{2.00000000}
 \end{array}
 $$
