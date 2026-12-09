@@ -20,6 +20,20 @@ $$
 \end{array}
 $$
 
+$$
+\begin{array}{r|l}
+& \kern0.7em 1.4 \\
+1.4 & \sqrt{2.00000000} \\
+& \left. \begin{array}{l}
+1.1 \times 1.1 = 1.21 \\
+1.2 \times 1.2 = 1.44 \\
+1.3 \times 1.3 = 1.69
+\end{array} \right\} \color{blue}{< 2} \\
+& \color{red}{1.\underline{4} \times 1.\underline{4}} = 1.96 \quad \color{red}{\checkmark} \\
+& 1.5 \times 1.5 = 2.25 \quad \color{blue}{> 2} \quad \color{red}{\times}
+\end{array}
+$$
+
 第一步：求平方根的第一位小数
 
 $$
