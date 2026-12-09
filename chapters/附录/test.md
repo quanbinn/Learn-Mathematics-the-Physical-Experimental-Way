@@ -9,6 +9,13 @@ $$
 \end{array}
 $$
 
+$$
+\renewcommand{\arraystretch}{0.9}
+\begin{array}{r|l}
+       & \quad 1 \\
+    1  & \sqrt{2.00000000}
+\end{array}
+$$
 
 $$
 \begin{array}{r|l}
