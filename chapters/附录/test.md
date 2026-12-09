@@ -29,7 +29,7 @@ $$
 
 $$
 \begin{array}{r|l}
-       & \kern0.7em 1.41 \\
+       & \kern0.7em 1.4 1 \\
   1.41 & \sqrt{2.00000000} \\
        & \color{red}{1.4\underline{1} \times 1.4\underline{1}} = 1.9881 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
        & 1.42 \times 1.42 = 2.0164 \quad \color{blue}{> 2} \quad \color{red}{\times}
@@ -40,7 +40,7 @@ $$
 
 $$
 \begin{array}{r|l}
-& \kern0.7em 1.4,1,4 \dots \\
+& \kern0.7em 1.4 1 4 \dots \\
 1.414 & \sqrt{2.00000000} \\
 & 1.411 \times 1.411 = 1.990921 \quad \color{blue}{<2} \\
 & 1.412 \times 1.412 = 1.993744 \quad \color{blue}{<2} \\
@@ -50,6 +50,9 @@ $$
 \end{array}
 $$
 
+第四步：求平方根的第四位小数
+第五步：求平方根的第五位小数
+第六步：求平方根的第六位小数
 
 
 -------------------
