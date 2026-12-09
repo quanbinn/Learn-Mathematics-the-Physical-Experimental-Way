@@ -3,7 +3,7 @@
 ## 实验步骤
 
 $$
-1 \qquad \sqrt{\overset{1}{2}.00000000}
+1 \qquad \overset{\displaystyle 1}{\sqrt{2.00000000}}
 $$
 
 $$
