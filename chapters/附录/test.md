@@ -3,9 +3,9 @@
 ## 实验步骤
 
 $$
-\begin{array}{r|l}
-       & 1 \\
-    1  & \sqrt{2.00\,00\,00\,00}
+\begin{array}{l}
+\phantom{\sqrt{2}} 1 \\
+1 \sqrt{\overline{2.00000000}}
 \end{array}
 $$
 
