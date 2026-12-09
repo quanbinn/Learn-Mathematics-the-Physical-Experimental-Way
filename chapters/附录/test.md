@@ -3,15 +3,10 @@
 ## 实验步骤
 
 $$
-1 \qquad \overset{\displaystyle 1}{\sqrt{2.00000000}}
+1 \qquad \sqrt{\rlap{\raisebox{2.2ex}{\scriptstyle 1}}2.00000000}
 $$
 
-$$
-\begin{array}{l}
-\phantom{\sqrt{2}} 1 \\
-1 \sqrt{\overline{2.00000000}}
-\end{array}
-$$
+
 
 $$
 \begin{array}{r|l}
