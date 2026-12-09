@@ -29,7 +29,7 @@ $$
 
 $$
 \begin{array}{r|l}
-       & \kern0.7em 1.4\,1 \\
+       & \kern0.7em 1.41 \\
   1.41 & \sqrt{2.00000000} \\
        & \color{red}{1.4\underline{1} \times 1.4\underline{1}} = 1.9881 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
        & 1.42 \times 1.42 = 2.0164 \quad \color{blue}{> 2} \quad \color{red}{\times}
