@@ -3,9 +3,11 @@
 ## 实验步骤
 
 $$
-1 \qquad \sqrt{\overset{\scriptstyle 1}{2}.00000000}
+\begin{array}{r|l}
+       & \quad 1 \\
+    1  & \sqrt{2.00000000} \\
+\end{array}
 $$
-
 
 
 $$
