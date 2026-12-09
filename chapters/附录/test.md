@@ -5,32 +5,53 @@
 $$
 \begin{array}{r|l}
        & \kern0.7em 1 \\
-    1  & \sqrt{2.00000000}
-\end{array}
-$$
-
-$$
-\begin{array}{r|l}
-       & \kern0.7em 1 \\
     1  & \sqrt{2.00000000} \\
        & \color{red}{1 \times 1} = 1 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
        & 2 \times 2 = 4 \quad \color{blue}{> 2} \quad \color{red}{\times}
 \end{array}
 $$
 
+第一步：求平方根的第一位小数
 $$
 \begin{array}{r|l}
-       & \quad 1 \\[-2pt]
-    1  & \sqrt{2.00000000} \\
-       & \color{red}{1 \times 1} = 1 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
-       & 2 \times 2 = 4 \quad \color{blue}{> 2} \quad \color{red}{\times}
+       & \kern0.7em 1.4 \\
+  1.4  & \sqrt{2.00000000} \\
+       & \left. \begin{array}{l} 1.1 \times 1.1 = 1.21 \\ 1.2 \times 1.2 = 1.44 \\ 1.3 \times 1.3 = 1.69 \end{array} \right\} \color{blue}{< 2} \\
+       & \color{red}{1.\underline{4} \times 1.\underline{4}} = 1.96 \quad \color{red}{\checkmark} \\
+       & 1.5 \times 1.5 = 2.25 \quad \color{blue}{> 2} \quad \color{red}{\times}
 \end{array}
 $$
+
+第二步：求平方根的第二位小数
+$$
+\begin{array}{r|l}
+       & \kern0.7em 1.4\,1 \\
+  1.41 & \sqrt{2.00000000} \\
+       & \color{red}{1.4\underline{1} \times 1.4\underline{1}} = 1.9881 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
+       & 1.42 \times 1.42 = 2.0164 \quad \color{blue}{> 2} \quad \color{red}{\times}
+\end{array}
+$$
+
+第三步：求平方根的第三位小数
+$$
+\begin{array}{r|l}
+       & \kern0.7em 1.4\,1\,4 \dots \\
+  1.414 & \sqrt{2.00000000} \\
+       & \left. \begin{array}{l} 1.411 \times 1.411 = 1.990921 \\ 1.412 \times 1.412 = 1.993744 \\ 1.413 \times 1.413 = 1.996569 \end{array} \right\} \color{blue}{< 2} \\
+       & \color{red}{1.4\underline{1}\underline{4} \times 1.4\underline{1}\underline{4}} = 1.999396 \quad \color{red}{\checkmark} \\
+       & 1.415 \times 1.415 = 2.002225 \quad \color{blue}{> 2} \quad \color{red}{\times}
+\end{array}
+$$
+
+
+
+-------------------
+
 
 $$
 \begin{array}{r|l}
        & \quad 1.4 \\[-2pt]
-  1.4  & \sqrt{2.00\,00\,00\,00} \\
+  1.4  & \sqrt{2.00000000} \\
        & \left. \begin{array}{l} 1.1 \times 1.1 = 1.21 \\ 1.2 \times 1.2 = 1.44 \\ 1.3 \times 1.3 = 1.69 \end{array} \right\} \color{blue}{< 2} \\
        & \color{red}{1.\underline{4} \times 1.\underline{4}} = 1.96 \quad \color{red}{\checkmark} \\
        & 1.5 \times 1.5 = 2.25 \quad \color{blue}{> 2} \quad \color{red}{\times}
@@ -40,7 +61,7 @@ $$
 $$
 \begin{array}{r|l}
        & \quad 1.4\,1 \\[-2pt]
-  1.41 & \sqrt{2.00\,00\,00\,00} \\
+  1.41 & \sqrt{2.00000000} \\
        & \color{red}{1.4\underline{1} \times 1.4\underline{1}} = 1.9881 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
        & 1.42 \times 1.42 = 2.0164 \quad \color{blue}{> 2} \quad \color{red}{\times}
 \end{array}
@@ -49,7 +70,7 @@ $$
 $$
 \begin{array}{r|l}
        & \quad 1.4\,1\,4 \dots \\[-2pt]
-  1.414 & \sqrt{2.00\,00\,00\,00} \\
+  1.414 & \sqrt{2.00000000} \\
        & \left. \begin{array}{l} 1.411 \times 1.411 = 1.990921 \\ 1.412 \times 1.412 = 1.993744 \\ 1.413 \times 1.413 = 1.996569 \end{array} \right\} \color{blue}{< 2} \\
        & \color{red}{1.4\underline{1}\underline{4} \times 1.4\underline{1}\underline{4}} = 1.999396 \quad \color{red}{\checkmark} \\
        & 1.415 \times 1.415 = 2.002225 \quad \color{blue}{> 2} \quad \color{red}{\times}
