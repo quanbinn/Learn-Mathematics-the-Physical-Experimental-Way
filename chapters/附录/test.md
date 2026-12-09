@@ -29,7 +29,7 @@ $$
 
 $$
 \begin{array}{r|l}
-       & \kern0.7em 1.4 1 \\
+       & \kern0.7em 1.41 \\
   1.41 & \sqrt{2.00000000} \\
        & \color{red}{1.4\underline{1} \times 1.4\underline{1}} = 1.9881 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
        & 1.42 \times 1.42 = 2.0164 \quad \color{blue}{> 2} \quad \color{red}{\times}
@@ -40,7 +40,7 @@ $$
 
 $$
 \begin{array}{r|l}
-& \kern0.7em 1.4 1 4 \dots \\
+& \kern0.7em 1.414 \dots \\
 1.414 & \sqrt{2.00000000} \\
 & 1.411 \times 1.411 = 1.990921 \quad \color{blue}{<2} \\
 & 1.412 \times 1.412 = 1.993744 \quad \color{blue}{<2} \\
@@ -51,9 +51,43 @@ $$
 $$
 
 第四步：求平方根的第四位小数
+
+$$
+\begin{array}{r|l}
+& \kern0.7em 1.4142 \dots \\
+1.4142 & \sqrt{2.00000000} \\
+& 1.4140 \times 1.4140 = 1.999396 \quad \color{blue}{<2} \\
+& 1.4141 \times 1.4141 = 1.99967881 \quad \color{blue}{<2} \\
+& \color{red}{1.41\underline{4}\underline{2} \times 1.41\underline{4}\underline{2}} = 1.99996164 \quad \color{blue}{<2} \quad \color{red}{\checkmark} \\
+& 1.4143 \times 1.4143 = 2.00024449 \quad \color{blue}{>2} \quad \color{red}{\times}
+\end{array}
+$$
+
 第五步：求平方根的第五位小数
+
+$$
+\begin{array}{r|l}
+& \kern0.7em 1.41421 \dots \\
+1.41421 & \sqrt{2.00000000} \\
+& 1.41420 \times 1.41420 = 1.99996164 \quad \color{blue}{<2} \\
+& \color{red}{1.414\underline{2}\underline{1} \times 1.414\underline{2}\underline{1}} = 1.9999899241 \quad \color{blue}{<2} \quad \color{red}{\checkmark} \\
+& 1.41422 \times 1.41422 = 2.0000182084 \quad \color{blue}{>2} \quad \color{red}{\times}
+\end{array}
+$$
+
 第六步：求平方根的第六位小数
 
+$$
+\begin{array}{r|l}
+& \kern0.7em 1.414213 \dots \\
+1.414213 & \sqrt{2.00000000} \\
+& 1.414210 \times 1.414210 = 1.9999899241 \quad \color{blue}{<2} \\
+& 1.414211 \times 1.414211 = 1.999992752521 \quad \color{blue}{<2} \\
+& 1.414212 \times 1.414212 = 1.999995580944 \quad \color{blue}{<2} \\
+& \color{red}{1.4142\underline{1}\underline{3} \times 1.4142\underline{1}\underline{3}} = 1.999998409369 \quad \color{blue}{<2} \quad \color{red}{\checkmark} \\
+& 1.414214 \times 1.414214 = 2.000001237796 \quad \color{blue}{>2} \quad \color{red}{\times}
+\end{array}
+$$
 
 -------------------
 
