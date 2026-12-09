@@ -3,7 +3,7 @@
 ## 实验步骤
 
 $$
-1 \qquad \sqrt{\rlap{\raisebox{2.2ex}{\scriptstyle 1}}2.00000000}
+1 \qquad \sqrt{\overset{\scriptstyle 1}{2}.00000000}
 $$
 
 
