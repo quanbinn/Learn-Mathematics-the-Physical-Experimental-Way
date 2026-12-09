@@ -43,7 +43,7 @@ $$
 1.2 \times 1.2 = 1.44 \\
 1.3 \times 1.3 = 1.69
 \end{array}
-\quad \} \quad \color{blue}{< 2} \\
+\quad \rbrace \quad \color{blue}{< 2} \\
 & \color{red}{1.\underline{4} \times 1.\underline{4}} = 1.96 \quad \color{red}{\checkmark} \\
 & 1.5 \times 1.5 = 2.25 \quad \color{blue}{> 2} \quad \color{red}{\times}
 \end{array}
