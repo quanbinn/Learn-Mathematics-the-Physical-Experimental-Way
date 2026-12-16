@@ -16,11 +16,10 @@
 - 假设千分之一位的数值为4，那么 $1.414 \times 1.414 = 1.999396 < 2$，判断出这个数值可能为4；
 - 假设千分之一位的数值为5，那么 $1.415 \times 1.415 < 2.002225 > 2$，判断出这个数值不可能为5或者比5大。
 
-
 $$
-\begin{array}{r|l}
+\begin{array}{rl}
        & \kern0.7em 1 \\
-    1  & \sqrt{2.00000000} \\
+  1    & \sqrt{2.00000000} \\
        & \color{red}{1 \times 1} = 1 \quad \color{blue}{< 2} \quad \color{red}{\checkmark} \\
        & 2 \times 2 = 4 \quad \color{blue}{> 2} \quad \color{red}{\times}
 \end{array}
